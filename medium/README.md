@@ -1,1 +1,1 @@
-Meadium Exercises
+Medium Exercises
