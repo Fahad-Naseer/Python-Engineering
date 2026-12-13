@@ -8,15 +8,13 @@ I'm Fahad, a Software Engineering student (5th semester, Superior University Lah
 
 ## What This Repo Is
 
-A running log of Python exercises solved on a set daily schedule. Each solution is committed here to stay consistent and build a visible track record.
+A running log of Python exercises solved on a set schedule. Each solution is committed here to stay consistent and build a visible track record.
 
 ## Structure
 
 ```
 python-engineer/
-├── easy/
-├── medium/
-├── hard/
+├── Assigned-Work/
 └── automation/      # Python scripts for cloud/automation practice
 ```
 
