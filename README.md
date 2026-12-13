@@ -14,7 +14,9 @@ A running log of Python exercises solved on a set schedule. Each solution is com
 
 ```
 python-engineer/
-├── Assigned-Work/
+├── easy/
+├── medium/
+├── hard/
 └── automation/      # Python scripts for cloud/automation practice
 ```
 
